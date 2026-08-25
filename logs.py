@@ -14,3 +14,7 @@ def log_action(action: str, details: dict):
     logs.append(entry)
 
     return entry
+def get_logs():
+    """Return all recorded system actions."""
+
+    return logs
